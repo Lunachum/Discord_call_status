@@ -1,0 +1,11 @@
+{
+  "client_id": "ここにClient IDを入れる",
+  "client_secret": "ここにClient Secretを入れる",
+  "redirect_uri": "http://127.0.0.1",
+
+  "details": "",
+  "show_call_kind": false,
+  "show_elapsed": true,
+  "activity_type": 0,
+  "poll_seconds": 3
+}
